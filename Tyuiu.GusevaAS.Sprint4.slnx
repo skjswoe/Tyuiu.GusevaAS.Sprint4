@@ -24,4 +24,9 @@
     <Project Path="Tyuiu.GusevaAS.Sprint4.Task4.V2.Test/Tyuiu.GusevaAS.Sprint4.Task4.V2.Test.csproj" />
     <Project Path="Tyuiu.GusevaAS.Sprint4.Task4.V2/Tyuiu.GusevaAS.Sprint4.Task4.V2.csproj" />
   </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.GusevaAS.Sprint4.Task5.V20.Lib/Tyuiu.GusevaAS.Sprint4.Task5.V20.Lib.csproj" />
+    <Project Path="Tyuiu.GusevaAS.Sprint4.Task5.V20.Test/Tyuiu.GusevaAS.Sprint4.Task5.V20.Test.csproj" />
+    <Project Path="Tyuiu.GusevaAS.Sprint4.Task5.V20/Tyuiu.GusevaAS.Sprint4.Task5.V20.csproj" />
+  </Folder>
 </Solution>
